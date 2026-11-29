@@ -241,6 +241,10 @@
   "2026-11-27": {
    "count": 2,
    "uniques": 1
+  },
+  "2026-11-28": {
+   "count": 0,
+   "uniques": 0
   }
  },
  "clones": {
@@ -483,6 +487,10 @@
   "2026-11-27": {
    "count": 70,
    "uniques": 35
+  },
+  "2026-11-28": {
+   "count": 15,
+   "uniques": 10
   }
  },
  "referrers": {
@@ -1125,6 +1133,18 @@
    {
     "referrer": "github.com",
     "count": 58,
+    "uniques": 2
+   },
+   {
+    "referrer": "uuia.app",
+    "count": 1,
+    "uniques": 1
+   }
+  ],
+  "2026-11-29": [
+   {
+    "referrer": "github.com",
+    "count": 56,
     "uniques": 2
    },
    {
@@ -3806,6 +3826,68 @@
     "count": 10,
     "uniques": 1
    }
+  ],
+  "2026-11-29": [
+   {
+    "path": "/SNSFT/identityphysics",
+    "title": "Overview",
+    "count": 103,
+    "uniques": 2
+   },
+   {
+    "path": "/SNSFT/identityphysics/upload",
+    "title": "/upload",
+    "count": 31,
+    "uniques": 1
+   },
+   {
+    "path": "/SNSFT/identityphysics/tree/main/SNSFL",
+    "title": "/tree/main/SNSFL",
+    "count": 25,
+    "uniques": 3
+   },
+   {
+    "path": "/SNSFT/identityphysics/actions",
+    "title": "/actions",
+    "count": 25,
+    "uniques": 1
+   },
+   {
+    "path": "/SNSFT/identityphysics/tree/main/proofpress",
+    "title": "/tree/main/proofpress",
+    "count": 18,
+    "uniques": 1
+   },
+   {
+    "path": "/SNSFT/identityphysics/upload/main/proofpress",
+    "title": "/upload/main/proofpress",
+    "count": 15,
+    "uniques": 1
+   },
+   {
+    "path": "/SNSFT/identityphysics/blob/main/README.md",
+    "title": "/blob/main/README.md",
+    "count": 12,
+    "uniques": 1
+   },
+   {
+    "path": "/SNSFT/identityphysics/edit/main/README.md",
+    "title": "/edit/main/README.md",
+    "count": 11,
+    "uniques": 1
+   },
+   {
+    "path": "/SNSFT/identityphysics/tree/main/.github",
+    "title": "/tree/main/.github",
+    "count": 11,
+    "uniques": 1
+   },
+   {
+    "path": "/SNSFT/identityphysics/projects",
+    "title": "/projects",
+    "count": 10,
+    "uniques": 1
+   }
   ]
  },
  "repo_stats": {
@@ -4080,9 +4162,17 @@
    "open_issues": 0,
    "size_kb": 16302,
    "commits_24h": 0
+  },
+  "2026-11-29": {
+   "stars": 0,
+   "forks": 0,
+   "watchers": 0,
+   "open_issues": 0,
+   "size_kb": 16303,
+   "commits_24h": 0
   }
  },
- "updated": "2026-11-28T17:30:45Z",
+ "updated": "2026-11-29T17:47:32Z",
  "ci_runs": {
   "2026-10-13": 0,
   "2026-10-14": 0,
@@ -4130,7 +4220,8 @@
   "2026-11-25": 19,
   "2026-11-26": 4,
   "2026-11-27": 1,
-  "2026-11-28": 1
+  "2026-11-28": 1,
+  "2026-11-29": 1
  },
  "pushes": {
   "2026-10-13": {
@@ -4364,6 +4455,11 @@
    "lean_files": 0
   },
   "2026-11-28": {
+   "commits": 0,
+   "files": 0,
+   "lean_files": 0
+  },
+  "2026-11-29": {
    "commits": 0,
    "files": 0,
    "lean_files": 0
