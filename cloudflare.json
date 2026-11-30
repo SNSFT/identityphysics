@@ -5954,8 +5954,8 @@
        "count": 2
       },
       {
-       "path": "/proofpressorg-editorial-board.html",
-       "crawler": "meta-webindexer",
+       "path": "/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js",
+       "crawler": "Googlebot",
        "count": 1
       },
       {
@@ -6069,8 +6069,8 @@
        "count": 1
       },
       {
-       "path": "/proofpressorg-psy-simulation-layer.html",
-       "crawler": "Googlebot",
+       "path": "/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js",
+       "crawler": "meta-webindexer",
        "count": 1
       },
       {
@@ -6084,8 +6084,8 @@
        "count": 1
       },
       {
-       "path": "/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js",
-       "crawler": "meta-webindexer",
+       "path": "/proofpressorg-psy-simulation-layer.html",
+       "crawler": "Googlebot",
        "count": 1
       },
       {
@@ -6094,9 +6094,616 @@
        "count": 1
       }
      ]
+    },
+    "2026-11-29": {
+     "pageviews": 170,
+     "uniques": 196,
+     "cached": 1,
+     "threats": 19,
+     "countries": [
+      {
+       "k": "US",
+       "n": 284,
+       "visits": 70
+      },
+      {
+       "k": "CN",
+       "n": 42,
+       "visits": 16
+      },
+      {
+       "k": "FR",
+       "n": 32,
+       "visits": 1
+      },
+      {
+       "k": "MX",
+       "n": 15,
+       "visits": 7
+      },
+      {
+       "k": "HK",
+       "n": 15,
+       "visits": 9
+      },
+      {
+       "k": "DE",
+       "n": 11,
+       "visits": 3
+      },
+      {
+       "k": "SG",
+       "n": 8,
+       "visits": 2
+      },
+      {
+       "k": "GB",
+       "n": 6,
+       "visits": 0
+      },
+      {
+       "k": "BR",
+       "n": 6,
+       "visits": 3
+      },
+      {
+       "k": "KR",
+       "n": 5,
+       "visits": 3
+      },
+      {
+       "k": "JP",
+       "n": 5,
+       "visits": 3
+      },
+      {
+       "k": "ID",
+       "n": 3,
+       "visits": 3
+      },
+      {
+       "k": "CL",
+       "n": 3,
+       "visits": 1
+      },
+      {
+       "k": "NL",
+       "n": 2,
+       "visits": 0
+      },
+      {
+       "k": "AU",
+       "n": 2,
+       "visits": 2
+      },
+      {
+       "k": "TR",
+       "n": 1,
+       "visits": 0
+      },
+      {
+       "k": "BG",
+       "n": 1,
+       "visits": 0
+      },
+      {
+       "k": "RO",
+       "n": 1,
+       "visits": 0
+      },
+      {
+       "k": "DK",
+       "n": 1,
+       "visits": 1
+      }
+     ],
+     "browsers": [
+      {
+       "k": "Unknown",
+       "n": 194,
+       "visits": 53
+      },
+      {
+       "k": "Chrome",
+       "n": 127,
+       "visits": 25
+      },
+      {
+       "k": "MobileSafari",
+       "n": 70,
+       "visits": 32
+      },
+      {
+       "k": "GoogleBot",
+       "n": 22,
+       "visits": 4
+      },
+      {
+       "k": "Firefox",
+       "n": 10,
+       "visits": 5
+      },
+      {
+       "k": "Safari",
+       "n": 6,
+       "visits": 0
+      },
+      {
+       "k": "ChromeMobile",
+       "n": 5,
+       "visits": 0
+      },
+      {
+       "k": "AppleBot",
+       "n": 4,
+       "visits": 2
+      },
+      {
+       "k": "BingBot",
+       "n": 3,
+       "visits": 3
+      },
+      {
+       "k": "ChromeMobileWebview",
+       "n": 2,
+       "visits": 0
+      }
+     ],
+     "os": [
+      {
+       "k": "Unknown",
+       "n": 213,
+       "visits": 57
+      },
+      {
+       "k": "Windows",
+       "n": 102,
+       "visits": 17
+      },
+      {
+       "k": "iOS",
+       "n": 70,
+       "visits": 32
+      },
+      {
+       "k": "MacOSX",
+       "n": 38,
+       "visits": 14
+      },
+      {
+       "k": "Android",
+       "n": 14,
+       "visits": 3
+      },
+      {
+       "k": "Linux",
+       "n": 6,
+       "visits": 1
+      }
+     ],
+     "devices": [
+      {
+       "k": "desktop",
+       "n": 319,
+       "visits": 79
+      },
+      {
+       "k": "mobile",
+       "n": 122,
+       "visits": 44
+      },
+      {
+       "k": "tablet",
+       "n": 2,
+       "visits": 1
+      }
+     ],
+     "status": [
+      {
+       "k": "200",
+       "n": 285,
+       "visits": 124
+      },
+      {
+       "k": "404",
+       "n": 72,
+       "visits": 0
+      },
+      {
+       "k": "301",
+       "n": 51,
+       "visits": 0
+      },
+      {
+       "k": "403",
+       "n": 19,
+       "visits": 0
+      },
+      {
+       "k": "405",
+       "n": 6,
+       "visits": 0
+      },
+      {
+       "k": "499",
+       "n": 4,
+       "visits": 0
+      },
+      {
+       "k": "304",
+       "n": 3,
+       "visits": 0
+      },
+      {
+       "k": "206",
+       "n": 3,
+       "visits": 0
+      }
+     ],
+     "cache": [
+      {
+       "k": "dynamic",
+       "n": 384,
+       "visits": 124
+      },
+      {
+       "k": "none",
+       "n": 23,
+       "visits": 0
+      },
+      {
+       "k": "expired",
+       "n": 16,
+       "visits": 0
+      },
+      {
+       "k": "revalidated",
+       "n": 13,
+       "visits": 0
+      },
+      {
+       "k": "miss",
+       "n": 6,
+       "visits": 0
+      },
+      {
+       "k": "hit",
+       "n": 1,
+       "visits": 0
+      }
+     ],
+     "probes": [
+      {
+       "k": "/.git/HEAD",
+       "n": 4,
+       "visits": 0
+      },
+      {
+       "k": "/.env",
+       "n": 2,
+       "visits": 0
+      },
+      {
+       "k": "/.env.production.local",
+       "n": 1,
+       "visits": 0
+      },
+      {
+       "k": "/.git/config",
+       "n": 1,
+       "visits": 0
+      },
+      {
+       "k": "/.aws/credentials",
+       "n": 1,
+       "visits": 0
+      },
+      {
+       "k": "/wp-config.php",
+       "n": 1,
+       "visits": 0
+      },
+      {
+       "k": "/.env.test",
+       "n": 1,
+       "visits": 0
+      },
+      {
+       "k": "/.env.gz",
+       "n": 1,
+       "visits": 0
+      },
+      {
+       "k": "/wp-config.php.bak",
+       "n": 1,
+       "visits": 0
+      },
+      {
+       "k": "/.env.backup",
+       "n": 1,
+       "visits": 0
+      },
+      {
+       "k": "/.env.save",
+       "n": 1,
+       "visits": 0
+      },
+      {
+       "k": "/.env.local",
+       "n": 1,
+       "visits": 0
+      },
+      {
+       "k": "/.env.old",
+       "n": 1,
+       "visits": 0
+      },
+      {
+       "k": "/secrets.json",
+       "n": 1,
+       "visits": 0
+      },
+      {
+       "k": "/.env.production",
+       "n": 1,
+       "visits": 0
+      }
+     ],
+     "requests": 443,
+     "visits": 124,
+     "bytes": 10326154,
+     "crawlers": {
+      "Applebot": {
+       "ok": 4,
+       "fail": 0,
+       "bytes": 45830
+      },
+      "ChatGPT-User": {
+       "ok": 6,
+       "fail": 3,
+       "bytes": 96538
+      },
+      "GPTBot": {
+       "ok": 41,
+       "fail": 0,
+       "bytes": 462242
+      },
+      "Googlebot": {
+       "ok": 20,
+       "fail": 2,
+       "bytes": 131010
+      },
+      "OAI-SearchBot": {
+       "ok": 23,
+       "fail": 3,
+       "bytes": 3266576
+      },
+      "bingbot": {
+       "ok": 3,
+       "fail": 0,
+       "bytes": 54920
+      },
+      "facebookexternalhit": {
+       "ok": 4,
+       "fail": 0,
+       "bytes": 126207
+      },
+      "meta-externalagent": {
+       "ok": 1,
+       "fail": 0,
+       "bytes": 144315
+      },
+      "meta-webindexer": {
+       "ok": 12,
+       "fail": 0,
+       "bytes": 2551682
+      }
+     },
+     "paths": [
+      {
+       "path": "/robots.txt",
+       "crawler": "Googlebot",
+       "count": 10
+      },
+      {
+       "path": "/",
+       "crawler": "ChatGPT-User",
+       "count": 4
+      },
+      {
+       "path": "/robots.txt",
+       "crawler": "OAI-SearchBot",
+       "count": 4
+      },
+      {
+       "path": "/robots.txt",
+       "crawler": "facebookexternalhit",
+       "count": 3
+      },
+      {
+       "path": "/.dev.vars",
+       "crawler": "ChatGPT-User",
+       "count": 2
+      },
+      {
+       "path": "/.pypirc",
+       "crawler": "Googlebot",
+       "count": 2
+      },
+      {
+       "path": "/.netrc",
+       "crawler": "Googlebot",
+       "count": 2
+      },
+      {
+       "path": "/proofpressorg-geometric-completion.html",
+       "crawler": "meta-webindexer",
+       "count": 2
+      },
+      {
+       "path": "/config.yaml",
+       "crawler": "ChatGPT-User",
+       "count": 2
+      },
+      {
+       "path": "/",
+       "crawler": "Googlebot",
+       "count": 2
+      },
+      {
+       "path": "/proofpressorg-two-readings-substrates.html",
+       "crawler": "meta-webindexer",
+       "count": 2
+      },
+      {
+       "path": "/proofpressorg-bbn-reduction.html",
+       "crawler": "meta-webindexer",
+       "count": 2
+      },
+      {
+       "path": "/proofpressorg-quantum-gravity.html",
+       "crawler": "meta-webindexer",
+       "count": 2
+      },
+      {
+       "path": "/proofpressorg-open-access.html",
+       "crawler": "bingbot",
+       "count": 1
+      },
+      {
+       "path": "/proofpressorg-universal-pump.html",
+       "crawler": "Googlebot",
+       "count": 1
+      },
+      {
+       "path": "/proofpressorg-propulsion-total-consistency.html",
+       "crawler": "meta-externalagent",
+       "count": 1
+      },
+      {
+       "path": "/proofpressorg-fatigue-damping-loss",
+       "crawler": "OAI-SearchBot",
+       "count": 1
+      },
+      {
+       "path": "/proofpressorg-goldilocks-annulus",
+       "crawler": "OAI-SearchBot",
+       "count": 1
+      },
+      {
+       "path": "/proofpressorg-algebra.md",
+       "crawler": "GPTBot",
+       "count": 1
+      },
+      {
+       "path": "/proofpressorg-gc-running-coupling.html",
+       "crawler": "GPTBot",
+       "count": 1
+      },
+      {
+       "path": "/proofpressorg-bbn-reduction.md",
+       "crawler": "GPTBot",
+       "count": 1
+      },
+      {
+       "path": "/proofpressorg-geometric-completion.html",
+       "crawler": "OAI-SearchBot",
+       "count": 1
+      },
+      {
+       "path": "/favicon.ico",
+       "crawler": "meta-webindexer",
+       "count": 1
+      },
+      {
+       "path": "/proofpressorg-two-readings-substrates",
+       "crawler": "OAI-SearchBot",
+       "count": 1
+      },
+      {
+       "path": "/proofpressorg-gc-electroweak-trilogy.md",
+       "crawler": "GPTBot",
+       "count": 1
+      },
+      {
+       "path": "/COSM",
+       "crawler": "OAI-SearchBot",
+       "count": 1
+      },
+      {
+       "path": "/proofpressorg-alpha-tl1001.md",
+       "crawler": "GPTBot",
+       "count": 1
+      },
+      {
+       "path": "/proofpressorg-open-access.html",
+       "crawler": "meta-webindexer",
+       "count": 1
+      },
+      {
+       "path": "/proofpressorg-velocity-addition-doppler.html",
+       "crawler": "facebookexternalhit",
+       "count": 1
+      },
+      {
+       "path": "/proofpressorg-propulsion-total-consistency",
+       "crawler": "OAI-SearchBot",
+       "count": 1
+      },
+      {
+       "path": "/proofpressorg-nuclear-physics.html",
+       "crawler": "GPTBot",
+       "count": 1
+      },
+      {
+       "path": "/proofpressorg-velocity-addition-doppler",
+       "crawler": "OAI-SearchBot",
+       "count": 1
+      },
+      {
+       "path": "/proofpressorg-cosmological-corpus.html",
+       "crawler": "GPTBot",
+       "count": 1
+      },
+      {
+       "path": "/proofpressorg-isomorphism.md",
+       "crawler": "GPTBot",
+       "count": 1
+      },
+      {
+       "path": "/proofpressorg-calculus.html",
+       "crawler": "GPTBot",
+       "count": 1
+      },
+      {
+       "path": "/proofpressorg-bounded-uncertainty.md",
+       "crawler": "GPTBot",
+       "count": 1
+      },
+      {
+       "path": "/sitemap.xml",
+       "crawler": "GPTBot",
+       "count": 1
+      },
+      {
+       "path": "/proofpressorg-novikov.md",
+       "crawler": "GPTBot",
+       "count": 1
+      },
+      {
+       "path": "/proofpressorg-geometric-completion",
+       "crawler": "Googlebot",
+       "count": 1
+      },
+      {
+       "path": "/proofpressorg-propulsion-corridor",
+       "crawler": "OAI-SearchBot",
+       "count": 1
+      }
+     ]
     }
    }
   }
  },
- "updated": "2026-11-29T17:47:48Z"
+ "updated": "2026-11-30T22:30:31Z"
 }
