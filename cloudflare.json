@@ -12261,8 +12261,8 @@
        "count": 1
       },
       {
-       "path": "/proofpressorg-advertising.html",
-       "crawler": "meta-webindexer",
+       "path": "/proofpressorg-psy-perma.md",
+       "crawler": "Googlebot",
        "count": 1
       },
       {
@@ -12271,8 +12271,8 @@
        "count": 1
       },
       {
-       "path": "/proofpressorg-psy-perma.md",
-       "crawler": "Googlebot",
+       "path": "/proofpressorg-advertising.html",
+       "crawler": "meta-webindexer",
        "count": 1
       },
       {
@@ -12346,9 +12346,646 @@
        "count": 1
       }
      ]
+    },
+    "2026-12-10": {
+     "pageviews": 161,
+     "uniques": 221,
+     "cached": 82,
+     "threats": 480,
+     "countries": [
+      {
+       "k": "NL",
+       "n": 1534,
+       "visits": 1
+      },
+      {
+       "k": "US",
+       "n": 181,
+       "visits": 72
+      },
+      {
+       "k": "CN",
+       "n": 133,
+       "visits": 30
+      },
+      {
+       "k": "GB",
+       "n": 22,
+       "visits": 2
+      },
+      {
+       "k": "PL",
+       "n": 13,
+       "visits": 11
+      },
+      {
+       "k": "DE",
+       "n": 6,
+       "visits": 2
+      },
+      {
+       "k": "FR",
+       "n": 6,
+       "visits": 3
+      },
+      {
+       "k": "SG",
+       "n": 5,
+       "visits": 0
+      },
+      {
+       "k": "BE",
+       "n": 4,
+       "visits": 1
+      },
+      {
+       "k": "MX",
+       "n": 4,
+       "visits": 2
+      },
+      {
+       "k": "CM",
+       "n": 3,
+       "visits": 1
+      },
+      {
+       "k": "BR",
+       "n": 3,
+       "visits": 0
+      },
+      {
+       "k": "TH",
+       "n": 2,
+       "visits": 1
+      },
+      {
+       "k": "HK",
+       "n": 2,
+       "visits": 2
+      },
+      {
+       "k": "UA",
+       "n": 2,
+       "visits": 1
+      },
+      {
+       "k": "JP",
+       "n": 2,
+       "visits": 0
+      },
+      {
+       "k": "IN",
+       "n": 2,
+       "visits": 1
+      },
+      {
+       "k": "KR",
+       "n": 2,
+       "visits": 0
+      },
+      {
+       "k": "TW",
+       "n": 1,
+       "visits": 1
+      },
+      {
+       "k": "CH",
+       "n": 1,
+       "visits": 0
+      }
+     ],
+     "browsers": [
+      {
+       "k": "Unknown",
+       "n": 1707,
+       "visits": 80
+      },
+      {
+       "k": "Chrome",
+       "n": 119,
+       "visits": 27
+      },
+      {
+       "k": "GoogleBot",
+       "n": 37,
+       "visits": 2
+      },
+      {
+       "k": "MobileSafari",
+       "n": 23,
+       "visits": 7
+      },
+      {
+       "k": "ChromeMobile",
+       "n": 12,
+       "visits": 6
+      },
+      {
+       "k": "BingBot",
+       "n": 9,
+       "visits": 6
+      },
+      {
+       "k": "Edge",
+       "n": 7,
+       "visits": 0
+      },
+      {
+       "k": "AppleBot",
+       "n": 6,
+       "visits": 0
+      },
+      {
+       "k": "ChromeMobileWebview",
+       "n": 5,
+       "visits": 3
+      },
+      {
+       "k": "Firefox",
+       "n": 3,
+       "visits": 0
+      },
+      {
+       "k": "Opera",
+       "n": 1,
+       "visits": 0
+      }
+     ],
+     "os": [
+      {
+       "k": "Unknown",
+       "n": 1727,
+       "visits": 87
+      },
+      {
+       "k": "Windows",
+       "n": 103,
+       "visits": 20
+      },
+      {
+       "k": "Android",
+       "n": 43,
+       "visits": 10
+      },
+      {
+       "k": "MacOSX",
+       "n": 25,
+       "visits": 6
+      },
+      {
+       "k": "iOS",
+       "n": 23,
+       "visits": 7
+      },
+      {
+       "k": "Linux",
+       "n": 6,
+       "visits": 1
+      },
+      {
+       "k": "ChromeOS",
+       "n": 2,
+       "visits": 0
+      }
+     ],
+     "devices": [
+      {
+       "k": "desktop",
+       "n": 1860,
+       "visits": 112
+      },
+      {
+       "k": "mobile",
+       "n": 66,
+       "visits": 17
+      },
+      {
+       "k": "tablet",
+       "n": 3,
+       "visits": 2
+      }
+     ],
+     "status": [
+      {
+       "k": "404",
+       "n": 694,
+       "visits": 0
+      },
+      {
+       "k": "403",
+       "n": 529,
+       "visits": 0
+      },
+      {
+       "k": "301",
+       "n": 370,
+       "visits": 0
+      },
+      {
+       "k": "200",
+       "n": 285,
+       "visits": 131
+      },
+      {
+       "k": "304",
+       "n": 28,
+       "visits": 0
+      },
+      {
+       "k": "204",
+       "n": 10,
+       "visits": 0
+      },
+      {
+       "k": "405",
+       "n": 8,
+       "visits": 0
+      },
+      {
+       "k": "499",
+       "n": 2,
+       "visits": 0
+      },
+      {
+       "k": "206",
+       "n": 2,
+       "visits": 0
+      },
+      {
+       "k": "503",
+       "n": 1,
+       "visits": 0
+      }
+     ],
+     "cache": [
+      {
+       "k": "dynamic",
+       "n": 1161,
+       "visits": 131
+      },
+      {
+       "k": "none",
+       "n": 544,
+       "visits": 0
+      },
+      {
+       "k": "miss",
+       "n": 91,
+       "visits": 0
+      },
+      {
+       "k": "hit",
+       "n": 87,
+       "visits": 0
+      },
+      {
+       "k": "expired",
+       "n": 28,
+       "visits": 0
+      },
+      {
+       "k": "revalidated",
+       "n": 18,
+       "visits": 0
+      }
+     ],
+     "probes": [
+      {
+       "k": "/.env-example",
+       "n": 81,
+       "visits": 0
+      },
+      {
+       "k": "/.env-backup",
+       "n": 8,
+       "visits": 0
+      },
+      {
+       "k": "/.env.dev.local",
+       "n": 8,
+       "visits": 0
+      },
+      {
+       "k": "/.env.preprod",
+       "n": 8,
+       "visits": 0
+      },
+      {
+       "k": "/.git/index",
+       "n": 7,
+       "visits": 0
+      },
+      {
+       "k": "/.env.email",
+       "n": 7,
+       "visits": 0
+      },
+      {
+       "k": "/wp-config.php.save",
+       "n": 7,
+       "visits": 0
+      },
+      {
+       "k": "/panel/.env",
+       "n": 7,
+       "visits": 0
+      },
+      {
+       "k": "/.env.behat",
+       "n": 7,
+       "visits": 0
+      },
+      {
+       "k": "/.env.default",
+       "n": 7,
+       "visits": 0
+      },
+      {
+       "k": "/.env.qa",
+       "n": 7,
+       "visits": 0
+      },
+      {
+       "k": "/kyc/.env",
+       "n": 7,
+       "visits": 0
+      },
+      {
+       "k": "/.env.2",
+       "n": 7,
+       "visits": 0
+      },
+      {
+       "k": "/.env-sample",
+       "n": 6,
+       "visits": 0
+      },
+      {
+       "k": "/.env.test.local",
+       "n": 6,
+       "visits": 0
+      }
+     ],
+     "requests": 1929,
+     "visits": 131,
+     "bytes": 23960222,
+     "crawlers": {
+      "Applebot": {
+       "ok": 6,
+       "fail": 0,
+       "bytes": 39787
+      },
+      "Baiduspider": {
+       "ok": 1,
+       "fail": 1,
+       "bytes": 7388
+      },
+      "ChatGPT-User": {
+       "ok": 1,
+       "fail": 0,
+       "bytes": 16508
+      },
+      "ClaudeBot": {
+       "ok": 11,
+       "fail": 0,
+       "bytes": 61689
+      },
+      "GPTBot": {
+       "ok": 1,
+       "fail": 0,
+       "bytes": 2458
+      },
+      "Googlebot": {
+       "ok": 37,
+       "fail": 0,
+       "bytes": 120218
+      },
+      "OAI-SearchBot": {
+       "ok": 5,
+       "fail": 0,
+       "bytes": 2370767
+      },
+      "bingbot": {
+       "ok": 8,
+       "fail": 1,
+       "bytes": 144251
+      },
+      "facebookexternalhit": {
+       "ok": 3,
+       "fail": 0,
+       "bytes": 4174
+      },
+      "meta-webindexer": {
+       "ok": 4,
+       "fail": 0,
+       "bytes": 1438380
+      }
+     },
+     "paths": [
+      {
+       "path": "/robots.txt",
+       "crawler": "Googlebot",
+       "count": 10
+      },
+      {
+       "path": "/",
+       "crawler": "Googlebot",
+       "count": 5
+      },
+      {
+       "path": "/robots.txt",
+       "crawler": "ClaudeBot",
+       "count": 5
+      },
+      {
+       "path": "/sitemap.xml",
+       "crawler": "ClaudeBot",
+       "count": 4
+      },
+      {
+       "path": "/robots.txt",
+       "crawler": "Applebot",
+       "count": 3
+      },
+      {
+       "path": "/robots.txt",
+       "crawler": "facebookexternalhit",
+       "count": 3
+      },
+      {
+       "path": "/robots.txt",
+       "crawler": "OAI-SearchBot",
+       "count": 3
+      },
+      {
+       "path": "/index.html",
+       "crawler": "bingbot",
+       "count": 2
+      },
+      {
+       "path": "/favicon.ico",
+       "crawler": "ClaudeBot",
+       "count": 2
+      },
+      {
+       "path": "/",
+       "crawler": "bingbot",
+       "count": 2
+      },
+      {
+       "path": "/proofpressorg-propulsion-total-consistency.html",
+       "crawler": "meta-webindexer",
+       "count": 2
+      },
+      {
+       "path": "/proofpressorg-two-readings-substrates.md",
+       "crawler": "bingbot",
+       "count": 1
+      },
+      {
+       "path": "/proofpressorg-geometric-base-energy-ladder.html",
+       "crawler": "Googlebot",
+       "count": 1
+      },
+      {
+       "path": "/proofpressorg-psy-locus-of-control.md",
+       "crawler": "Applebot",
+       "count": 1
+      },
+      {
+       "path": "/proofpressorg-sm-reduction.md",
+       "crawler": "Googlebot",
+       "count": 1
+      },
+      {
+       "path": "/sitemap.xml",
+       "crawler": "GPTBot",
+       "count": 1
+      },
+      {
+       "path": "/proofpressorg-ctc.html",
+       "crawler": "Googlebot",
+       "count": 1
+      },
+      {
+       "path": "/proofpressorg-bbn-reduction.html",
+       "crawler": "Googlebot",
+       "count": 1
+      },
+      {
+       "path": "/proofpressorg-duodecimal-coordinates.md",
+       "crawler": "Googlebot",
+       "count": 1
+      },
+      {
+       "path": "/proofpressorg-octet-parity",
+       "crawler": "bingbot",
+       "count": 1
+      },
+      {
+       "path": "/proofpressorg-psy-emotional-primitives.md",
+       "crawler": "Googlebot",
+       "count": 1
+      },
+      {
+       "path": "/proofpressorg-psy-polyvagal.md",
+       "crawler": "Applebot",
+       "count": 1
+      },
+      {
+       "path": "/proofpressorg-propellant-law.html",
+       "crawler": "bingbot",
+       "count": 1
+      },
+      {
+       "path": "/cdn-cgi/l/email-protection",
+       "crawler": "Baiduspider",
+       "count": 1
+      },
+      {
+       "path": "/proofpressorg-cosmo-reduction.md",
+       "crawler": "Googlebot",
+       "count": 1
+      },
+      {
+       "path": "/robots.txt",
+       "crawler": "bingbot",
+       "count": 1
+      },
+      {
+       "path": "/proofpressorg-thermo-reduction.md",
+       "crawler": "Applebot",
+       "count": 1
+      },
+      {
+       "path": "/proofpressorg-leptoquark-exclusion.html",
+       "crawler": "Googlebot",
+       "count": 1
+      },
+      {
+       "path": "/proofpressorg-open-access.html",
+       "crawler": "Googlebot",
+       "count": 1
+      },
+      {
+       "path": "/proofpressorg-psy-act.html",
+       "crawler": "Googlebot",
+       "count": 1
+      },
+      {
+       "path": "/proofpressorg-fatigue-damping-loss.html",
+       "crawler": "Googlebot",
+       "count": 1
+      },
+      {
+       "path": "/proofpressorg-geometric-completion.html",
+       "crawler": "OAI-SearchBot",
+       "count": 1
+      },
+      {
+       "path": "/proofpressorg-psy-growth-mindset.html",
+       "crawler": "Googlebot",
+       "count": 1
+      },
+      {
+       "path": "/sitemap.xml",
+       "crawler": "meta-webindexer",
+       "count": 1
+      },
+      {
+       "path": "/proofpressorg-editorial-board.html",
+       "crawler": "Baiduspider",
+       "count": 1
+      },
+      {
+       "path": "/proofpressorg-review-process.html",
+       "crawler": "Googlebot",
+       "count": 1
+      },
+      {
+       "path": "/proofpressorg-contact.html",
+       "crawler": "Googlebot",
+       "count": 1
+      },
+      {
+       "path": "/proofpressorg-element-de.md",
+       "crawler": "Googlebot",
+       "count": 1
+      },
+      {
+       "path": "/proofpressorg-st-reduction.html",
+       "crawler": "Googlebot",
+       "count": 1
+      },
+      {
+       "path": "/proofpressorg-dft-reduction.html",
+       "crawler": "Googlebot",
+       "count": 1
+      }
+     ]
     }
    }
   }
  },
- "updated": "2026-12-10T00:03:05Z"
+ "updated": "2026-12-11T02:36:11Z"
 }
