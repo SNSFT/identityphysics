@@ -13897,13 +13897,13 @@
        "count": 1
       },
       {
-       "path": "/proofpressorg-goldilocks-annulus.html",
-       "crawler": "bingbot",
+       "path": "/proofpressorg-hodgkin-huxley.md",
+       "crawler": "Applebot",
        "count": 1
       },
       {
-       "path": "/proofpressorg-hodgkin-huxley.md",
-       "crawler": "Applebot",
+       "path": "/proofpressorg-goldilocks-annulus.html",
+       "crawler": "bingbot",
        "count": 1
       },
       {
@@ -13917,9 +13917,621 @@
        "count": 1
       }
      ]
+    },
+    "2026-12-13": {
+     "pageviews": 304,
+     "uniques": 563,
+     "cached": 7,
+     "threats": 299,
+     "countries": [
+      {
+       "k": "BE",
+       "n": 768,
+       "visits": 1
+      },
+      {
+       "k": "CN",
+       "n": 560,
+       "visits": 128
+      },
+      {
+       "k": "US",
+       "n": 153,
+       "visits": 99
+      },
+      {
+       "k": "GB",
+       "n": 31,
+       "visits": 1
+      },
+      {
+       "k": "MX",
+       "n": 20,
+       "visits": 1
+      },
+      {
+       "k": "DE",
+       "n": 16,
+       "visits": 5
+      },
+      {
+       "k": "HK",
+       "n": 14,
+       "visits": 4
+      },
+      {
+       "k": "SG",
+       "n": 10,
+       "visits": 4
+      },
+      {
+       "k": "FR",
+       "n": 10,
+       "visits": 4
+      },
+      {
+       "k": "JP",
+       "n": 4,
+       "visits": 3
+      },
+      {
+       "k": "ES",
+       "n": 3,
+       "visits": 1
+      },
+      {
+       "k": "KR",
+       "n": 3,
+       "visits": 2
+      },
+      {
+       "k": "NO",
+       "n": 2,
+       "visits": 1
+      },
+      {
+       "k": "BR",
+       "n": 2,
+       "visits": 2
+      },
+      {
+       "k": "ID",
+       "n": 2,
+       "visits": 1
+      },
+      {
+       "k": "TN",
+       "n": 1,
+       "visits": 1
+      },
+      {
+       "k": "FI",
+       "n": 1,
+       "visits": 0
+      },
+      {
+       "k": "MK",
+       "n": 1,
+       "visits": 0
+      },
+      {
+       "k": "AU",
+       "n": 1,
+       "visits": 1
+      },
+      {
+       "k": "CO",
+       "n": 1,
+       "visits": 1
+      }
+     ],
+     "browsers": [
+      {
+       "k": "Unknown",
+       "n": 1290,
+       "visits": 164
+      },
+      {
+       "k": "Chrome",
+       "n": 201,
+       "visits": 46
+      },
+      {
+       "k": "MobileSafari",
+       "n": 84,
+       "visits": 41
+      },
+      {
+       "k": "ChromeMobile",
+       "n": 8,
+       "visits": 4
+      },
+      {
+       "k": "AppleBot",
+       "n": 7,
+       "visits": 0
+      },
+      {
+       "k": "BingBot",
+       "n": 4,
+       "visits": 4
+      },
+      {
+       "k": "Edge",
+       "n": 4,
+       "visits": 0
+      },
+      {
+       "k": "GoogleBot",
+       "n": 3,
+       "visits": 1
+      },
+      {
+       "k": "Firefox",
+       "n": 3,
+       "visits": 0
+      }
+     ],
+     "os": [
+      {
+       "k": "Unknown",
+       "n": 1297,
+       "visits": 169
+      },
+      {
+       "k": "Windows",
+       "n": 168,
+       "visits": 41
+      },
+      {
+       "k": "iOS",
+       "n": 83,
+       "visits": 41
+      },
+      {
+       "k": "MacOSX",
+       "n": 40,
+       "visits": 3
+      },
+      {
+       "k": "Linux",
+       "n": 8,
+       "visits": 2
+      },
+      {
+       "k": "Android",
+       "n": 8,
+       "visits": 4
+      }
+     ],
+     "devices": [
+      {
+       "k": "desktop",
+       "n": 1499,
+       "visits": 211
+      },
+      {
+       "k": "mobile",
+       "n": 91,
+       "visits": 44
+      },
+      {
+       "k": "tablet",
+       "n": 14,
+       "visits": 5
+      }
+     ],
+     "status": [
+      {
+       "k": "200",
+       "n": 502,
+       "visits": 260
+      },
+      {
+       "k": "301",
+       "n": 385,
+       "visits": 0
+      },
+      {
+       "k": "404",
+       "n": 294,
+       "visits": 0
+      },
+      {
+       "k": "403",
+       "n": 287,
+       "visits": 0
+      },
+      {
+       "k": "499",
+       "n": 124,
+       "visits": 0
+      },
+      {
+       "k": "204",
+       "n": 4,
+       "visits": 0
+      },
+      {
+       "k": "405",
+       "n": 4,
+       "visits": 0
+      },
+      {
+       "k": "304",
+       "n": 3,
+       "visits": 0
+      },
+      {
+       "k": "206",
+       "n": 1,
+       "visits": 0
+      }
+     ],
+     "cache": [
+      {
+       "k": "dynamic",
+       "n": 1080,
+       "visits": 260
+      },
+      {
+       "k": "none",
+       "n": 417,
+       "visits": 0
+      },
+      {
+       "k": "miss",
+       "n": 62,
+       "visits": 0
+      },
+      {
+       "k": "revalidated",
+       "n": 21,
+       "visits": 0
+      },
+      {
+       "k": "expired",
+       "n": 15,
+       "visits": 0
+      },
+      {
+       "k": "hit",
+       "n": 9,
+       "visits": 0
+      }
+     ],
+     "probes": [
+      {
+       "k": "/.env.save",
+       "n": 11,
+       "visits": 0
+      },
+      {
+       "k": "/.env.mail",
+       "n": 8,
+       "visits": 0
+      },
+      {
+       "k": "/.env/",
+       "n": 8,
+       "visits": 0
+      },
+      {
+       "k": "/.env.compose",
+       "n": 6,
+       "visits": 0
+      },
+      {
+       "k": "/.env.php.bak",
+       "n": 6,
+       "visits": 0
+      },
+      {
+       "k": "/aws.env.json",
+       "n": 6,
+       "visits": 0
+      },
+      {
+       "k": "/.env.4",
+       "n": 6,
+       "visits": 0
+      },
+      {
+       "k": "/.env.anthropic",
+       "n": 6,
+       "visits": 0
+      },
+      {
+       "k": "/.env.save.1",
+       "n": 6,
+       "visits": 0
+      },
+      {
+       "k": "/.env.test",
+       "n": 5,
+       "visits": 0
+      },
+      {
+       "k": "/.gitmodules",
+       "n": 5,
+       "visits": 0
+      },
+      {
+       "k": "/.env.heroku.example",
+       "n": 4,
+       "visits": 0
+      },
+      {
+       "k": "/.git-credentials",
+       "n": 4,
+       "visits": 0
+      },
+      {
+       "k": "/.env.prd",
+       "n": 4,
+       "visits": 0
+      },
+      {
+       "k": "/.env.render",
+       "n": 4,
+       "visits": 0
+      }
+     ],
+     "requests": 1604,
+     "visits": 260,
+     "bytes": 26993479,
+     "crawlers": {
+      "Applebot": {
+       "ok": 7,
+       "fail": 0,
+       "bytes": 44877
+      },
+      "Baiduspider": {
+       "ok": 369,
+       "fail": 0,
+       "bytes": 9463314
+      },
+      "ChatGPT-User": {
+       "ok": 4,
+       "fail": 0,
+       "bytes": 54895
+      },
+      "GPTBot": {
+       "ok": 1,
+       "fail": 0,
+       "bytes": 2457
+      },
+      "Googlebot": {
+       "ok": 3,
+       "fail": 0,
+       "bytes": 22354
+      },
+      "OAI-SearchBot": {
+       "ok": 6,
+       "fail": 0,
+       "bytes": 2372409
+      },
+      "bingbot": {
+       "ok": 4,
+       "fail": 0,
+       "bytes": 65116
+      },
+      "facebookexternalhit": {
+       "ok": 1,
+       "fail": 0,
+       "bytes": 1527
+      },
+      "meta-webindexer": {
+       "ok": 3,
+       "fail": 0,
+       "bytes": 323841
+      }
+     },
+     "paths": [
+      {
+       "path": "/robots.txt",
+       "crawler": "OAI-SearchBot",
+       "count": 4
+      },
+      {
+       "path": "/robots.txt",
+       "crawler": "Applebot",
+       "count": 3
+      },
+      {
+       "path": "/proofpressorg-geometric-completion.html",
+       "crawler": "Baiduspider",
+       "count": 3
+      },
+      {
+       "path": "/proofpressorg-power-limited-drive.md",
+       "crawler": "Baiduspider",
+       "count": 3
+      },
+      {
+       "path": "/",
+       "crawler": "ChatGPT-User",
+       "count": 3
+      },
+      {
+       "path": "/proofpressorg-sactime.html",
+       "crawler": "Baiduspider",
+       "count": 2
+      },
+      {
+       "path": "/proofpressorg-42-laws.md",
+       "crawler": "Baiduspider",
+       "count": 2
+      },
+      {
+       "path": "/proofpressorg-two-readings-substrates.html",
+       "crawler": "Baiduspider",
+       "count": 2
+      },
+      {
+       "path": "/proofpressorg-psy-spiral-dynamics.md",
+       "crawler": "Baiduspider",
+       "count": 2
+      },
+      {
+       "path": "/proofpressorg-psy-self-compassion.html",
+       "crawler": "Baiduspider",
+       "count": 2
+      },
+      {
+       "path": "/proofpressorg-st-reduction.html",
+       "crawler": "Baiduspider",
+       "count": 2
+      },
+      {
+       "path": "/proofpressorg-category-theory.html",
+       "crawler": "Baiduspider",
+       "count": 2
+      },
+      {
+       "path": "/proofpressorg-darkmatter-detection.html",
+       "crawler": "Baiduspider",
+       "count": 2
+      },
+      {
+       "path": "/proofpressorg-transcendental-time-engine.md",
+       "crawler": "Baiduspider",
+       "count": 2
+      },
+      {
+       "path": "/proofpressorg-element-de.html",
+       "crawler": "Baiduspider",
+       "count": 2
+      },
+      {
+       "path": "/proofpressorg-gravity.md",
+       "crawler": "Baiduspider",
+       "count": 2
+      },
+      {
+       "path": "/proofpressorg-universal-pump.md",
+       "crawler": "Baiduspider",
+       "count": 2
+      },
+      {
+       "path": "/proofpressorg-electron.html",
+       "crawler": "Baiduspider",
+       "count": 2
+      },
+      {
+       "path": "/proofpressorg-burn-depth-thrust-floor.html",
+       "crawler": "Baiduspider",
+       "count": 2
+      },
+      {
+       "path": "/proofpressorg-propulsion-total-consistency.html",
+       "crawler": "meta-webindexer",
+       "count": 2
+      },
+      {
+       "path": "/proofpressorg-pi.html",
+       "crawler": "Baiduspider",
+       "count": 2
+      },
+      {
+       "path": "/proofpressorg-bbn-reduction.html",
+       "crawler": "Baiduspider",
+       "count": 2
+      },
+      {
+       "path": "/proofpressorg-terraformable-band.html",
+       "crawler": "Baiduspider",
+       "count": 2
+      },
+      {
+       "path": "/proofpressorg-psy-simulation-layer.html",
+       "crawler": "Baiduspider",
+       "count": 2
+      },
+      {
+       "path": "/proofpressorg-propellant-law.md",
+       "crawler": "Baiduspider",
+       "count": 2
+      },
+      {
+       "path": "/favicon.ico",
+       "crawler": "Baiduspider",
+       "count": 2
+      },
+      {
+       "path": "/proofpressorg-category-theory-layer2.md",
+       "crawler": "Baiduspider",
+       "count": 2
+      },
+      {
+       "path": "/proofpressorg-gc-higgs-mass.html",
+       "crawler": "Baiduspider",
+       "count": 2
+      },
+      {
+       "path": "/proofpressorg-dft-reduction.html",
+       "crawler": "Baiduspider",
+       "count": 2
+      },
+      {
+       "path": "/proofpressorg-tl-temperature",
+       "crawler": "Baiduspider",
+       "count": 2
+      },
+      {
+       "path": "/proofpressorg-pi.md",
+       "crawler": "Baiduspider",
+       "count": 2
+      },
+      {
+       "path": "/proofpressorg-ctc.html",
+       "crawler": "Baiduspider",
+       "count": 2
+      },
+      {
+       "path": "/proofpressorg-coordinate-extension.md",
+       "crawler": "Baiduspider",
+       "count": 2
+      },
+      {
+       "path": "/proofpressorg-octet-parity.md",
+       "crawler": "Baiduspider",
+       "count": 2
+      },
+      {
+       "path": "/proofpressorg-emancipation.md",
+       "crawler": "Baiduspider",
+       "count": 2
+      },
+      {
+       "path": "/sitemap.xml",
+       "crawler": "Baiduspider",
+       "count": 2
+      },
+      {
+       "path": "/robots.txt",
+       "crawler": "Googlebot",
+       "count": 2
+      },
+      {
+       "path": "/proofpressorg-four-color.md",
+       "crawler": "Baiduspider",
+       "count": 2
+      },
+      {
+       "path": "/proofpressorg-terraformable-band.md",
+       "crawler": "Baiduspider",
+       "count": 2
+      },
+      {
+       "path": "/proofpressorg-algebra.md",
+       "crawler": "Baiduspider",
+       "count": 2
+      }
+     ]
     }
    }
   }
  },
- "updated": "2026-12-13T01:09:17Z"
+ "updated": "2026-12-14T00:52:18Z"
 }
