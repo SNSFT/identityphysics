@@ -14869,7 +14869,7 @@
        "visits": 0
       },
       {
-       "k": "/.env.local.old",
+       "k": "/.env.postmark",
        "n": 8,
        "visits": 0
       },
@@ -14879,12 +14879,12 @@
        "visits": 0
       },
       {
-       "k": "/",
+       "k": "/.env.local.example",
        "n": 8,
        "visits": 0
       },
       {
-       "k": "/wp/.env",
+       "k": "/.env.local.old",
        "n": 8,
        "visits": 0
       },
@@ -15066,13 +15066,13 @@
        "count": 1
       },
       {
-       "path": "/robots.txt",
-       "crawler": "Amazonbot",
+       "path": "/proofpressorg-geometric-completion",
+       "crawler": "OAI-SearchBot",
        "count": 1
       },
       {
-       "path": "/proofpressorg-geometric-completion",
-       "crawler": "OAI-SearchBot",
+       "path": "/robots.txt",
+       "crawler": "Amazonbot",
        "count": 1
       },
       {
@@ -15612,5 +15612,5 @@
    }
   }
  },
- "updated": "2026-12-16T04:18:17Z"
+ "updated": "2026-12-16T19:26:40Z"
 }
