@@ -14674,14 +14674,14 @@
        "visits": 4
       },
       {
-       "k": "Edge",
-       "n": 7,
-       "visits": 0
-      },
-      {
        "k": "BingBot",
        "n": 7,
        "visits": 5
+      },
+      {
+       "k": "Edge",
+       "n": 7,
+       "visits": 0
       },
       {
        "k": "AppleBot",
@@ -14829,12 +14829,12 @@
        "visits": 0
       },
       {
-       "k": "/.env.local.bak",
+       "k": "/blog.env",
        "n": 12,
        "visits": 0
       },
       {
-       "k": "/blog.env",
+       "k": "/.env.local.bak",
        "n": 12,
        "visits": 0
       },
@@ -14854,12 +14854,12 @@
        "visits": 0
       },
       {
-       "k": "/web/.env",
+       "k": "/.env.prod",
        "n": 9,
        "visits": 0
       },
       {
-       "k": "/.env.prod",
+       "k": "/web/.env",
        "n": 9,
        "visits": 0
       },
@@ -14874,22 +14874,22 @@
        "visits": 0
       },
       {
-       "k": "/.env.1",
-       "n": 8,
-       "visits": 0
-      },
-      {
        "k": "/.env.suspected",
        "n": 8,
        "visits": 0
       },
       {
-       "k": "/.env.staging",
+       "k": "/",
        "n": 8,
        "visits": 0
       },
       {
-       "k": "/.env.local.example",
+       "k": "/wp/.env",
+       "n": 8,
+       "visits": 0
+      },
+      {
+       "k": "/.env_hidden",
        "n": 8,
        "visits": 0
       }
@@ -15066,13 +15066,13 @@
        "count": 1
       },
       {
-       "path": "/proofpressorg-geometric-completion",
-       "crawler": "OAI-SearchBot",
+       "path": "/robots.txt",
+       "crawler": "Amazonbot",
        "count": 1
       },
       {
-       "path": "/robots.txt",
-       "crawler": "Amazonbot",
+       "path": "/proofpressorg-geometric-completion",
+       "crawler": "OAI-SearchBot",
        "count": 1
       },
       {
@@ -15086,9 +15086,531 @@
        "count": 1
       }
      ]
+    },
+    "2026-12-15": {
+     "pageviews": 175,
+     "uniques": 242,
+     "cached": 3,
+     "threats": 255,
+     "countries": [
+      {
+       "k": "US",
+       "n": 739,
+       "visits": 89
+      },
+      {
+       "k": "CN",
+       "n": 27,
+       "visits": 6
+      },
+      {
+       "k": "BR",
+       "n": 16,
+       "visits": 11
+      },
+      {
+       "k": "HK",
+       "n": 13,
+       "visits": 6
+      },
+      {
+       "k": "DE",
+       "n": 10,
+       "visits": 3
+      },
+      {
+       "k": "SG",
+       "n": 8,
+       "visits": 4
+      },
+      {
+       "k": "NL",
+       "n": 7,
+       "visits": 1
+      },
+      {
+       "k": "MX",
+       "n": 7,
+       "visits": 3
+      },
+      {
+       "k": "ID",
+       "n": 6,
+       "visits": 0
+      },
+      {
+       "k": "KR",
+       "n": 5,
+       "visits": 3
+      },
+      {
+       "k": "FR",
+       "n": 5,
+       "visits": 3
+      },
+      {
+       "k": "GB",
+       "n": 4,
+       "visits": 4
+      },
+      {
+       "k": "TH",
+       "n": 3,
+       "visits": 1
+      },
+      {
+       "k": "JP",
+       "n": 3,
+       "visits": 1
+      },
+      {
+       "k": "AL",
+       "n": 3,
+       "visits": 1
+      },
+      {
+       "k": "VN",
+       "n": 3,
+       "visits": 1
+      },
+      {
+       "k": "PL",
+       "n": 3,
+       "visits": 0
+      },
+      {
+       "k": "TW",
+       "n": 2,
+       "visits": 1
+      },
+      {
+       "k": "BD",
+       "n": 2,
+       "visits": 2
+      },
+      {
+       "k": "BE",
+       "n": 2,
+       "visits": 0
+      }
+     ],
+     "browsers": [
+      {
+       "k": "Unknown",
+       "n": 687,
+       "visits": 63
+      },
+      {
+       "k": "Chrome",
+       "n": 125,
+       "visits": 57
+      },
+      {
+       "k": "MobileSafari",
+       "n": 55,
+       "visits": 28
+      },
+      {
+       "k": "GoogleBot",
+       "n": 12,
+       "visits": 3
+      },
+      {
+       "k": "BingBot",
+       "n": 6,
+       "visits": 5
+      },
+      {
+       "k": "AppleBot",
+       "n": 3,
+       "visits": 1
+      },
+      {
+       "k": "Edge",
+       "n": 3,
+       "visits": 0
+      }
+     ],
+     "os": [
+      {
+       "k": "Unknown",
+       "n": 702,
+       "visits": 70
+      },
+      {
+       "k": "Windows",
+       "n": 76,
+       "visits": 32
+      },
+      {
+       "k": "iOS",
+       "n": 55,
+       "visits": 28
+      },
+      {
+       "k": "MacOSX",
+       "n": 45,
+       "visits": 23
+      },
+      {
+       "k": "Linux",
+       "n": 10,
+       "visits": 3
+      },
+      {
+       "k": "Android",
+       "n": 3,
+       "visits": 1
+      }
+     ],
+     "devices": [
+      {
+       "k": "desktop",
+       "n": 832,
+       "visits": 128
+      },
+      {
+       "k": "mobile",
+       "n": 59,
+       "visits": 29
+      }
+     ],
+     "status": [
+      {
+       "k": "404",
+       "n": 325,
+       "visits": 0
+      },
+      {
+       "k": "403",
+       "n": 263,
+       "visits": 0
+      },
+      {
+       "k": "200",
+       "n": 246,
+       "visits": 157
+      },
+      {
+       "k": "301",
+       "n": 29,
+       "visits": 0
+      },
+      {
+       "k": "204",
+       "n": 8,
+       "visits": 0
+      },
+      {
+       "k": "499",
+       "n": 6,
+       "visits": 0
+      },
+      {
+       "k": "405",
+       "n": 6,
+       "visits": 0
+      },
+      {
+       "k": "304",
+       "n": 5,
+       "visits": 0
+      },
+      {
+       "k": "522",
+       "n": 2,
+       "visits": 0
+      },
+      {
+       "k": "206",
+       "n": 1,
+       "visits": 0
+      }
+     ],
+     "cache": [
+      {
+       "k": "dynamic",
+       "n": 536,
+       "visits": 157
+      },
+      {
+       "k": "none",
+       "n": 279,
+       "visits": 0
+      },
+      {
+       "k": "miss",
+       "n": 51,
+       "visits": 0
+      },
+      {
+       "k": "expired",
+       "n": 12,
+       "visits": 0
+      },
+      {
+       "k": "revalidated",
+       "n": 10,
+       "visits": 0
+      },
+      {
+       "k": "hit",
+       "n": 3,
+       "visits": 0
+      }
+     ],
+     "probes": [
+      {
+       "k": "/",
+       "n": 9,
+       "visits": 0
+      },
+      {
+       "k": "/.git/HEAD",
+       "n": 8,
+       "visits": 0
+      },
+      {
+       "k": "/.env.build",
+       "n": 8,
+       "visits": 0
+      },
+      {
+       "k": "/.env.example2",
+       "n": 6,
+       "visits": 0
+      },
+      {
+       "k": "/.envs/.production/.django",
+       "n": 6,
+       "visits": 0
+      },
+      {
+       "k": "/.env_example",
+       "n": 6,
+       "visits": 0
+      },
+      {
+       "k": "/.env1",
+       "n": 6,
+       "visits": 0
+      },
+      {
+       "k": "/.env_copy",
+       "n": 6,
+       "visits": 0
+      },
+      {
+       "k": "/.env.4",
+       "n": 6,
+       "visits": 0
+      },
+      {
+       "k": "/.env/",
+       "n": 6,
+       "visits": 0
+      },
+      {
+       "k": "/crm/.env",
+       "n": 6,
+       "visits": 0
+      },
+      {
+       "k": "/env/.env",
+       "n": 6,
+       "visits": 0
+      },
+      {
+       "k": "/.env.staging",
+       "n": 6,
+       "visits": 0
+      },
+      {
+       "k": "/.env.txt",
+       "n": 6,
+       "visits": 0
+      },
+      {
+       "k": "/.git/config",
+       "n": 6,
+       "visits": 0
+      }
+     ],
+     "requests": 891,
+     "visits": 157,
+     "bytes": 15733666,
+     "crawlers": {
+      "Applebot": {
+       "ok": 3,
+       "fail": 0,
+       "bytes": 19681
+      },
+      "Baiduspider": {
+       "ok": 1,
+       "fail": 0,
+       "bytes": 5163
+      },
+      "Bytespider": {
+       "ok": 1,
+       "fail": 0,
+       "bytes": 1614
+      },
+      "ChatGPT-User": {
+       "ok": 1,
+       "fail": 0,
+       "bytes": 16524
+      },
+      "GPTBot": {
+       "ok": 1,
+       "fail": 0,
+       "bytes": 2460
+      },
+      "Googlebot": {
+       "ok": 12,
+       "fail": 0,
+       "bytes": 75214
+      },
+      "OAI-SearchBot": {
+       "ok": 6,
+       "fail": 0,
+       "bytes": 2372388
+      },
+      "bingbot": {
+       "ok": 5,
+       "fail": 1,
+       "bytes": 90300
+      },
+      "facebookexternalhit": {
+       "ok": 1,
+       "fail": 0,
+       "bytes": 1517
+      },
+      "meta-webindexer": {
+       "ok": 1,
+       "fail": 0,
+       "bytes": 6436
+      }
+     },
+     "paths": [
+      {
+       "path": "/robots.txt",
+       "crawler": "Googlebot",
+       "count": 7
+      },
+      {
+       "path": "/robots.txt",
+       "crawler": "OAI-SearchBot",
+       "count": 4
+      },
+      {
+       "path": "/",
+       "crawler": "Applebot",
+       "count": 2
+      },
+      {
+       "path": "/proofpressorg-element-de",
+       "crawler": "Googlebot",
+       "count": 1
+      },
+      {
+       "path": "/robots.txt",
+       "crawler": "Bytespider",
+       "count": 1
+      },
+      {
+       "path": "/sitemap.xml",
+       "crawler": "GPTBot",
+       "count": 1
+      },
+      {
+       "path": "/proofpressorg-geometric-base-energy-ladder.html",
+       "crawler": "bingbot",
+       "count": 1
+      },
+      {
+       "path": "/proofpressorg-power-limited-drive.html",
+       "crawler": "Googlebot",
+       "count": 1
+      },
+      {
+       "path": "/proofpressorg-psy-ifs.html",
+       "crawler": "bingbot",
+       "count": 1
+      },
+      {
+       "path": "/robots.txt",
+       "crawler": "facebookexternalhit",
+       "count": 1
+      },
+      {
+       "path": "/proofpressorg-advertising.html",
+       "crawler": "bingbot",
+       "count": 1
+      },
+      {
+       "path": "/proofpressorg-moral-codes",
+       "crawler": "bingbot",
+       "count": 1
+      },
+      {
+       "path": "/robots.txt",
+       "crawler": "Applebot",
+       "count": 1
+      },
+      {
+       "path": "/GRAV",
+       "crawler": "bingbot",
+       "count": 1
+      },
+      {
+       "path": "/",
+       "crawler": "ChatGPT-User",
+       "count": 1
+      },
+      {
+       "path": "/proofpressorg-geometric-completion.html",
+       "crawler": "OAI-SearchBot",
+       "count": 1
+      },
+      {
+       "path": "/proofpressorg-alpha-tl1001.md",
+       "crawler": "Baiduspider",
+       "count": 1
+      },
+      {
+       "path": "/proofpressorg-publication-ethics.html",
+       "crawler": "meta-webindexer",
+       "count": 1
+      },
+      {
+       "path": "/proofpressorg-geometric-completion",
+       "crawler": "OAI-SearchBot",
+       "count": 1
+      },
+      {
+       "path": "/proofpressorg-qm-mag-reduction",
+       "crawler": "Googlebot",
+       "count": 1
+      },
+      {
+       "path": "/proofpressorg-psy-sdt.html",
+       "crawler": "Googlebot",
+       "count": 1
+      },
+      {
+       "path": "/proofpressorg-feo-heme-coupling.html",
+       "crawler": "bingbot",
+       "count": 1
+      },
+      {
+       "path": "/proofpressorg-alpha-tl1001.html",
+       "crawler": "Googlebot",
+       "count": 1
+      }
+     ]
     }
    }
   }
  },
- "updated": "2026-12-15T06:36:25Z"
+ "updated": "2026-12-16T04:18:17Z"
 }
