@@ -15608,9 +15608,526 @@
        "count": 1
       }
      ]
+    },
+    "2026-12-16": {
+     "pageviews": 94,
+     "uniques": 156,
+     "cached": 2,
+     "threats": 72,
+     "countries": [
+      {
+       "k": "BE",
+       "n": 361,
+       "visits": 1
+      },
+      {
+       "k": "US",
+       "n": 115,
+       "visits": 54
+      },
+      {
+       "k": "CN",
+       "n": 14,
+       "visits": 4
+      },
+      {
+       "k": "RU",
+       "n": 14,
+       "visits": 2
+      },
+      {
+       "k": "HK",
+       "n": 12,
+       "visits": 3
+      },
+      {
+       "k": "SE",
+       "n": 8,
+       "visits": 0
+      },
+      {
+       "k": "BR",
+       "n": 4,
+       "visits": 1
+      },
+      {
+       "k": "NL",
+       "n": 4,
+       "visits": 2
+      },
+      {
+       "k": "DE",
+       "n": 4,
+       "visits": 2
+      },
+      {
+       "k": "SG",
+       "n": 3,
+       "visits": 0
+      },
+      {
+       "k": "FR",
+       "n": 3,
+       "visits": 1
+      },
+      {
+       "k": "JP",
+       "n": 3,
+       "visits": 2
+      },
+      {
+       "k": "EC",
+       "n": 3,
+       "visits": 1
+      },
+      {
+       "k": "FI",
+       "n": 2,
+       "visits": 1
+      },
+      {
+       "k": "GB",
+       "n": 2,
+       "visits": 0
+      },
+      {
+       "k": "NO",
+       "n": 2,
+       "visits": 1
+      },
+      {
+       "k": "MY",
+       "n": 1,
+       "visits": 1
+      },
+      {
+       "k": "TN",
+       "n": 1,
+       "visits": 1
+      },
+      {
+       "k": "UA",
+       "n": 1,
+       "visits": 1
+      },
+      {
+       "k": "IN",
+       "n": 1,
+       "visits": 0
+      }
+     ],
+     "browsers": [
+      {
+       "k": "Unknown",
+       "n": 445,
+       "visits": 48
+      },
+      {
+       "k": "Chrome",
+       "n": 58,
+       "visits": 19
+      },
+      {
+       "k": "MobileSafari",
+       "n": 28,
+       "visits": 6
+      },
+      {
+       "k": "GoogleBot",
+       "n": 14,
+       "visits": 3
+      },
+      {
+       "k": "Silk",
+       "n": 5,
+       "visits": 1
+      },
+      {
+       "k": "Firefox",
+       "n": 5,
+       "visits": 1
+      },
+      {
+       "k": "Safari",
+       "n": 3,
+       "visits": 1
+      },
+      {
+       "k": "BingBot",
+       "n": 3,
+       "visits": 2
+      },
+      {
+       "k": "Edge",
+       "n": 3,
+       "visits": 0
+      }
+     ],
+     "os": [
+      {
+       "k": "Unknown",
+       "n": 456,
+       "visits": 52
+      },
+      {
+       "k": "Windows",
+       "n": 32,
+       "visits": 11
+      },
+      {
+       "k": "MacOSX",
+       "n": 29,
+       "visits": 8
+      },
+      {
+       "k": "iOS",
+       "n": 28,
+       "visits": 6
+      },
+      {
+       "k": "Android",
+       "n": 11,
+       "visits": 2
+      },
+      {
+       "k": "Linux",
+       "n": 8,
+       "visits": 2
+      }
+     ],
+     "devices": [
+      {
+       "k": "desktop",
+       "n": 524,
+       "visits": 72
+      },
+      {
+       "k": "mobile",
+       "n": 35,
+       "visits": 8
+      },
+      {
+       "k": "tablet",
+       "n": 5,
+       "visits": 1
+      }
+     ],
+     "status": [
+      {
+       "k": "404",
+       "n": 280,
+       "visits": 0
+      },
+      {
+       "k": "200",
+       "n": 148,
+       "visits": 81
+      },
+      {
+       "k": "403",
+       "n": 83,
+       "visits": 0
+      },
+      {
+       "k": "301",
+       "n": 27,
+       "visits": 0
+      },
+      {
+       "k": "304",
+       "n": 8,
+       "visits": 0
+      },
+      {
+       "k": "405",
+       "n": 6,
+       "visits": 0
+      },
+      {
+       "k": "204",
+       "n": 5,
+       "visits": 0
+      },
+      {
+       "k": "503",
+       "n": 4,
+       "visits": 0
+      },
+      {
+       "k": "206",
+       "n": 3,
+       "visits": 0
+      }
+     ],
+     "cache": [
+      {
+       "k": "dynamic",
+       "n": 422,
+       "visits": 81
+      },
+      {
+       "k": "none",
+       "n": 89,
+       "visits": 0
+      },
+      {
+       "k": "miss",
+       "n": 22,
+       "visits": 0
+      },
+      {
+       "k": "revalidated",
+       "n": 15,
+       "visits": 0
+      },
+      {
+       "k": "expired",
+       "n": 14,
+       "visits": 0
+      },
+      {
+       "k": "hit",
+       "n": 2,
+       "visits": 0
+      }
+     ],
+     "probes": [
+      {
+       "k": "/.env.php",
+       "n": 8,
+       "visits": 0
+      },
+      {
+       "k": "/Dockerrun.aws.json",
+       "n": 8,
+       "visits": 0
+      },
+      {
+       "k": "/.env.backup",
+       "n": 6,
+       "visits": 0
+      },
+      {
+       "k": "/wp-config.php.bak",
+       "n": 4,
+       "visits": 0
+      },
+      {
+       "k": "/.envrc",
+       "n": 4,
+       "visits": 0
+      },
+      {
+       "k": "/.git-credentials",
+       "n": 4,
+       "visits": 0
+      },
+      {
+       "k": "/.git/logs/HEAD",
+       "n": 4,
+       "visits": 0
+      },
+      {
+       "k": "/.git/HEAD",
+       "n": 4,
+       "visits": 0
+      },
+      {
+       "k": "/secrets.env",
+       "n": 4,
+       "visits": 0
+      },
+      {
+       "k": "/.git/packed-refs",
+       "n": 3,
+       "visits": 0
+      },
+      {
+       "k": "/wp-config.php.old",
+       "n": 3,
+       "visits": 0
+      },
+      {
+       "k": "/.aws/credentials.txt",
+       "n": 2,
+       "visits": 0
+      },
+      {
+       "k": "/.aws/credentials.bak",
+       "n": 2,
+       "visits": 0
+      },
+      {
+       "k": "/wp-config.php.orig",
+       "n": 2,
+       "visits": 0
+      },
+      {
+       "k": "/api/.env",
+       "n": 2,
+       "visits": 0
+      }
+     ],
+     "requests": 564,
+     "visits": 81,
+     "bytes": 10397327,
+     "crawlers": {
+      "ChatGPT-User": {
+       "ok": 5,
+       "fail": 0,
+       "bytes": 73633
+      },
+      "GPTBot": {
+       "ok": 1,
+       "fail": 0,
+       "bytes": 2456
+      },
+      "Googlebot": {
+       "ok": 16,
+       "fail": 0,
+       "bytes": 93793
+      },
+      "OAI-SearchBot": {
+       "ok": 2,
+       "fail": 0,
+       "bytes": 2978
+      },
+      "bingbot": {
+       "ok": 3,
+       "fail": 0,
+       "bytes": 34077
+      },
+      "facebookexternalhit": {
+       "ok": 2,
+       "fail": 0,
+       "bytes": 3052
+      },
+      "meta-webindexer": {
+       "ok": 4,
+       "fail": 0,
+       "bytes": 1333227
+      }
+     },
+     "paths": [
+      {
+       "path": "/robots.txt",
+       "crawler": "Googlebot",
+       "count": 6
+      },
+      {
+       "path": "/",
+       "crawler": "Googlebot",
+       "count": 3
+      },
+      {
+       "path": "/robots.txt",
+       "crawler": "facebookexternalhit",
+       "count": 2
+      },
+      {
+       "path": "/",
+       "crawler": "ChatGPT-User",
+       "count": 2
+      },
+      {
+       "path": "/robots.txt",
+       "crawler": "OAI-SearchBot",
+       "count": 2
+      },
+      {
+       "path": "/proofpressorg-geometric-completion.html",
+       "crawler": "meta-webindexer",
+       "count": 1
+      },
+      {
+       "path": "/robots.txt",
+       "crawler": "bingbot",
+       "count": 1
+      },
+      {
+       "path": "/proofpressorg-contact.html",
+       "crawler": "ChatGPT-User",
+       "count": 1
+      },
+      {
+       "path": "/sitemap.xml",
+       "crawler": "GPTBot",
+       "count": 1
+      },
+      {
+       "path": "/proofpressorg-qm-mag-reduction.html",
+       "crawler": "Googlebot",
+       "count": 1
+      },
+      {
+       "path": "/",
+       "crawler": "bingbot",
+       "count": 1
+      },
+      {
+       "path": "/proofpressorg-propulsion-total-consistency.html",
+       "crawler": "meta-webindexer",
+       "count": 1
+      },
+      {
+       "path": "/proofpressorg-master",
+       "crawler": "bingbot",
+       "count": 1
+      },
+      {
+       "path": "/proofpressorg-propellant-law.html",
+       "crawler": "meta-webindexer",
+       "count": 1
+      },
+      {
+       "path": "/favicon-32.png",
+       "crawler": "Googlebot",
+       "count": 1
+      },
+      {
+       "path": "/proofpressorg-open-access.html",
+       "crawler": "ChatGPT-User",
+       "count": 1
+      },
+      {
+       "path": "/proofpressorg-archive.html",
+       "crawler": "ChatGPT-User",
+       "count": 1
+      },
+      {
+       "path": "/proofpressorg-publication-ethics.html",
+       "crawler": "meta-webindexer",
+       "count": 1
+      },
+      {
+       "path": "/proofpressorg-editorial-board.html",
+       "crawler": "Googlebot",
+       "count": 1
+      },
+      {
+       "path": "/apple-touch-icon.png",
+       "crawler": "Googlebot",
+       "count": 1
+      },
+      {
+       "path": "/proofpressorg-geometric-base-energy-ladder.html",
+       "crawler": "Googlebot",
+       "count": 1
+      },
+      {
+       "path": "/proofpressorg-propulsion-total-consistency.html",
+       "crawler": "Googlebot",
+       "count": 1
+      },
+      {
+       "path": "/proofpressorg-sovereign-time.html",
+       "crawler": "Googlebot",
+       "count": 1
+      }
+     ]
     }
    }
   }
  },
- "updated": "2026-12-16T19:26:40Z"
+ "updated": "2026-12-17T15:48:12Z"
 }
