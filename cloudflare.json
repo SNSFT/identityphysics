@@ -17744,16 +17744,6 @@
        "visits": 0
       },
       {
-       "k": "JP",
-       "n": 3,
-       "visits": 0
-      },
-      {
-       "k": "KR",
-       "n": 3,
-       "visits": 3
-      },
-      {
        "k": "BD",
        "n": 3,
        "visits": 0
@@ -17764,12 +17754,22 @@
        "visits": 0
       },
       {
-       "k": "PL",
-       "n": 2,
+       "k": "KR",
+       "n": 3,
+       "visits": 3
+      },
+      {
+       "k": "JP",
+       "n": 3,
        "visits": 0
       },
       {
        "k": "DZ",
+       "n": 2,
+       "visits": 0
+      },
+      {
+       "k": "PL",
        "n": 2,
        "visits": 0
       },
@@ -17779,7 +17779,7 @@
        "visits": 0
       },
       {
-       "k": "TN",
+       "k": "KZ",
        "n": 2,
        "visits": 0
       }
@@ -17787,7 +17787,7 @@
      "browsers": [
       {
        "k": "Chrome",
-       "n": 579,
+       "n": 578,
        "visits": 53
       },
       {
@@ -17955,7 +17955,7 @@
       },
       {
        "k": "expired",
-       "n": 24,
+       "n": 23,
        "visits": 0
       },
       {
@@ -17996,6 +17996,41 @@
        "visits": 0
       },
       {
+       "k": "/wp-config.php",
+       "n": 3,
+       "visits": 0
+      },
+      {
+       "k": "/wp-config.php.bak",
+       "n": 3,
+       "visits": 0
+      },
+      {
+       "k": "/.env.www",
+       "n": 3,
+       "visits": 0
+      },
+      {
+       "k": "/.env.bak.zip",
+       "n": 3,
+       "visits": 0
+      },
+      {
+       "k": "/.env.old",
+       "n": 3,
+       "visits": 0
+      },
+      {
+       "k": "/.env.prod",
+       "n": 3,
+       "visits": 0
+      },
+      {
+       "k": "/backups/.env",
+       "n": 3,
+       "visits": 0
+      },
+      {
        "k": "/.env.dev",
        "n": 3,
        "visits": 0
@@ -18006,42 +18041,7 @@
        "visits": 0
       },
       {
-       "k": "/.env.old",
-       "n": 3,
-       "visits": 0
-      },
-      {
-       "k": "/.env.www",
-       "n": 3,
-       "visits": 0
-      },
-      {
-       "k": "/wp-config.php.bak",
-       "n": 3,
-       "visits": 0
-      },
-      {
-       "k": "/.env.bak.zip",
-       "n": 3,
-       "visits": 0
-      },
-      {
-       "k": "/wp-config.php",
-       "n": 3,
-       "visits": 0
-      },
-      {
-       "k": "/backups/.env",
-       "n": 3,
-       "visits": 0
-      },
-      {
-       "k": "/.env.prod",
-       "n": 3,
-       "visits": 0
-      },
-      {
-       "k": "/.aws/credentials.js",
+       "k": "/backend/.env",
        "n": 2,
        "visits": 0
       }
@@ -18178,13 +18178,13 @@
        "count": 1
       },
       {
-       "path": "/proofpressorg-gc-higgs-mass.html",
-       "crawler": "Googlebot",
+       "path": "/robots.txt",
+       "crawler": "OAI-SearchBot",
        "count": 1
       },
       {
-       "path": "/robots.txt",
-       "crawler": "OAI-SearchBot",
+       "path": "/proofpressorg-gc-higgs-mass.html",
+       "crawler": "Googlebot",
        "count": 1
       },
       {
@@ -18208,9 +18208,506 @@
        "count": 1
       }
      ]
+    },
+    "2026-12-21": {
+     "pageviews": 369,
+     "uniques": 249,
+     "cached": 14,
+     "threats": 42,
+     "countries": [
+      {
+       "k": "US",
+       "n": 651,
+       "visits": 65
+      },
+      {
+       "k": "TW",
+       "n": 169,
+       "visits": 1
+      },
+      {
+       "k": "NL",
+       "n": 160,
+       "visits": 80
+      },
+      {
+       "k": "CN",
+       "n": 53,
+       "visits": 8
+      },
+      {
+       "k": "SG",
+       "n": 50,
+       "visits": 2
+      },
+      {
+       "k": "DE",
+       "n": 44,
+       "visits": 16
+      },
+      {
+       "k": "FR",
+       "n": 18,
+       "visits": 2
+      },
+      {
+       "k": "SE",
+       "n": 13,
+       "visits": 0
+      },
+      {
+       "k": "BR",
+       "n": 12,
+       "visits": 10
+      },
+      {
+       "k": "HK",
+       "n": 7,
+       "visits": 0
+      },
+      {
+       "k": "BD",
+       "n": 5,
+       "visits": 5
+      },
+      {
+       "k": "CA",
+       "n": 5,
+       "visits": 1
+      },
+      {
+       "k": "MX",
+       "n": 5,
+       "visits": 1
+      },
+      {
+       "k": "FI",
+       "n": 4,
+       "visits": 2
+      },
+      {
+       "k": "KR",
+       "n": 3,
+       "visits": 2
+      },
+      {
+       "k": "GB",
+       "n": 3,
+       "visits": 2
+      },
+      {
+       "k": "PK",
+       "n": 2,
+       "visits": 2
+      },
+      {
+       "k": "VN",
+       "n": 2,
+       "visits": 2
+      },
+      {
+       "k": "AR",
+       "n": 2,
+       "visits": 2
+      },
+      {
+       "k": "UA",
+       "n": 1,
+       "visits": 1
+      }
+     ],
+     "browsers": [
+      {
+       "k": "Chrome",
+       "n": 498,
+       "visits": 57
+      },
+      {
+       "k": "Edge",
+       "n": 181,
+       "visits": 1
+      },
+      {
+       "k": "Firefox",
+       "n": 180,
+       "visits": 2
+      },
+      {
+       "k": "Unknown",
+       "n": 170,
+       "visits": 67
+      },
+      {
+       "k": "ChromeMobile",
+       "n": 147,
+       "visits": 70
+      },
+      {
+       "k": "MobileSafari",
+       "n": 25,
+       "visits": 8
+      },
+      {
+       "k": "GoogleBot",
+       "n": 5,
+       "visits": 2
+      },
+      {
+       "k": "BingBot",
+       "n": 5,
+       "visits": 3
+      },
+      {
+       "k": "ChromeHeadless",
+       "n": 4,
+       "visits": 1
+      },
+      {
+       "k": "AppleBot",
+       "n": 3,
+       "visits": 0
+      },
+      {
+       "k": "Safari",
+       "n": 2,
+       "visits": 0
+      },
+      {
+       "k": "SamsungInternet",
+       "n": 2,
+       "visits": 0
+      }
+     ],
+     "os": [
+      {
+       "k": "Windows",
+       "n": 596,
+       "visits": 28
+      },
+      {
+       "k": "Linux",
+       "n": 188,
+       "visits": 4
+      },
+      {
+       "k": "Unknown",
+       "n": 180,
+       "visits": 72
+      },
+      {
+       "k": "Android",
+       "n": 149,
+       "visits": 70
+      },
+      {
+       "k": "MacOSX",
+       "n": 82,
+       "visits": 29
+      },
+      {
+       "k": "iOS",
+       "n": 25,
+       "visits": 8
+      },
+      {
+       "k": "ChromeOS",
+       "n": 2,
+       "visits": 0
+      }
+     ],
+     "devices": [
+      {
+       "k": "desktop",
+       "n": 1038,
+       "visits": 133
+      },
+      {
+       "k": "mobile",
+       "n": 184,
+       "visits": 78
+      }
+     ],
+     "status": [
+      {
+       "k": "200",
+       "n": 605,
+       "visits": 211
+      },
+      {
+       "k": "404",
+       "n": 453,
+       "visits": 0
+      },
+      {
+       "k": "301",
+       "n": 95,
+       "visits": 0
+      },
+      {
+       "k": "403",
+       "n": 39,
+       "visits": 0
+      },
+      {
+       "k": "499",
+       "n": 9,
+       "visits": 0
+      },
+      {
+       "k": "204",
+       "n": 8,
+       "visits": 0
+      },
+      {
+       "k": "405",
+       "n": 7,
+       "visits": 0
+      },
+      {
+       "k": "304",
+       "n": 4,
+       "visits": 0
+      },
+      {
+       "k": "206",
+       "n": 2,
+       "visits": 0
+      }
+     ],
+     "cache": [
+      {
+       "k": "dynamic",
+       "n": 1031,
+       "visits": 211
+      },
+      {
+       "k": "none",
+       "n": 76,
+       "visits": 0
+      },
+      {
+       "k": "expired",
+       "n": 42,
+       "visits": 0
+      },
+      {
+       "k": "miss",
+       "n": 42,
+       "visits": 0
+      },
+      {
+       "k": "revalidated",
+       "n": 17,
+       "visits": 0
+      },
+      {
+       "k": "hit",
+       "n": 14,
+       "visits": 0
+      }
+     ],
+     "probes": [
+      {
+       "k": "/.env",
+       "n": 5,
+       "visits": 0
+      },
+      {
+       "k": "/.git/config",
+       "n": 4,
+       "visits": 0
+      },
+      {
+       "k": "/.env.production",
+       "n": 4,
+       "visits": 0
+      },
+      {
+       "k": "/.env.local",
+       "n": 2,
+       "visits": 0
+      },
+      {
+       "k": "/.env.bak",
+       "n": 1,
+       "visits": 0
+      },
+      {
+       "k": "/.env.swp",
+       "n": 1,
+       "visits": 0
+      },
+      {
+       "k": "/.aws/config",
+       "n": 1,
+       "visits": 0
+      },
+      {
+       "k": "/.env.old",
+       "n": 1,
+       "visits": 0
+      },
+      {
+       "k": "/backend/.env",
+       "n": 1,
+       "visits": 0
+      },
+      {
+       "k": "/.env.dev",
+       "n": 1,
+       "visits": 0
+      },
+      {
+       "k": "/%2eenv",
+       "n": 1,
+       "visits": 0
+      },
+      {
+       "k": "/makeasmtp.php",
+       "n": 1,
+       "visits": 0
+      },
+      {
+       "k": "/app/.env",
+       "n": 1,
+       "visits": 0
+      },
+      {
+       "k": "/.git/HEAD",
+       "n": 1,
+       "visits": 0
+      },
+      {
+       "k": "/.env~",
+       "n": 1,
+       "visits": 0
+      }
+     ],
+     "requests": 1222,
+     "visits": 211,
+     "bytes": 27113109,
+     "crawlers": {
+      "Applebot": {
+       "ok": 2,
+       "fail": 1,
+       "bytes": 35445
+      },
+      "GPTBot": {
+       "ok": 1,
+       "fail": 0,
+       "bytes": 2554
+      },
+      "Googlebot": {
+       "ok": 5,
+       "fail": 0,
+       "bytes": 35815
+      },
+      "OAI-SearchBot": {
+       "ok": 3,
+       "fail": 0,
+       "bytes": 4471
+      },
+      "bingbot": {
+       "ok": 4,
+       "fail": 1,
+       "bytes": 87893
+      },
+      "facebookexternalhit": {
+       "ok": 2,
+       "fail": 0,
+       "bytes": 3062
+      },
+      "meta-webindexer": {
+       "ok": 2,
+       "fail": 0,
+       "bytes": 1163519
+      }
+     },
+     "paths": [
+      {
+       "path": "/robots.txt",
+       "crawler": "Googlebot",
+       "count": 3
+      },
+      {
+       "path": "/robots.txt",
+       "crawler": "OAI-SearchBot",
+       "count": 3
+      },
+      {
+       "path": "/robots.txt",
+       "crawler": "facebookexternalhit",
+       "count": 2
+      },
+      {
+       "path": "/proofpressorg-qm-mag-reduction.html",
+       "crawler": "Googlebot",
+       "count": 1
+      },
+      {
+       "path": "/proofpressorg-geometric-completion.html",
+       "crawler": "meta-webindexer",
+       "count": 1
+      },
+      {
+       "path": "/GRAV",
+       "crawler": "Applebot",
+       "count": 1
+      },
+      {
+       "path": "/proofpressorg-quantum-gravity.html",
+       "crawler": "meta-webindexer",
+       "count": 1
+      },
+      {
+       "path": "/sitemap.xml",
+       "crawler": "GPTBot",
+       "count": 1
+      },
+      {
+       "path": "/",
+       "crawler": "bingbot",
+       "count": 1
+      },
+      {
+       "path": "/proofpressorg-four-color.html",
+       "crawler": "Googlebot",
+       "count": 1
+      },
+      {
+       "path": "/index.html",
+       "crawler": "bingbot",
+       "count": 1
+      },
+      {
+       "path": "/proofpressorg-goldilocks-annulus.html",
+       "crawler": "bingbot",
+       "count": 1
+      },
+      {
+       "path": "/proofpressorg-propellant-law.md",
+       "crawler": "Applebot",
+       "count": 1
+      },
+      {
+       "path": "/robots.txt",
+       "crawler": "Applebot",
+       "count": 1
+      },
+      {
+       "path": "/GRAV",
+       "crawler": "bingbot",
+       "count": 1
+      },
+      {
+       "path": "/proofpressorg-feo-heme-coupling.md",
+       "crawler": "bingbot",
+       "count": 1
+      }
+     ]
     }
    }
   }
  },
- "updated": "2026-12-21T18:55:15Z"
+ "updated": "2026-12-22T16:43:36Z"
 }
