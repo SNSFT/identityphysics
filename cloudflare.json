@@ -18266,14 +18266,14 @@
        "visits": 0
       },
       {
-       "k": "BD",
-       "n": 5,
-       "visits": 5
-      },
-      {
        "k": "CA",
        "n": 5,
        "visits": 1
+      },
+      {
+       "k": "BD",
+       "n": 5,
+       "visits": 5
       },
       {
        "k": "MX",
@@ -18286,13 +18286,18 @@
        "visits": 2
       },
       {
+       "k": "GB",
+       "n": 3,
+       "visits": 2
+      },
+      {
        "k": "KR",
        "n": 3,
        "visits": 2
       },
       {
-       "k": "GB",
-       "n": 3,
+       "k": "AR",
+       "n": 2,
        "visits": 2
       },
       {
@@ -18306,12 +18311,7 @@
        "visits": 2
       },
       {
-       "k": "AR",
-       "n": 2,
-       "visits": 2
-      },
-      {
-       "k": "UA",
+       "k": "RU",
        "n": 1,
        "visits": 1
       }
@@ -18705,9 +18705,436 @@
        "count": 1
       }
      ]
+    },
+    "2026-12-22": {
+     "pageviews": 290,
+     "uniques": 310,
+     "cached": 6,
+     "threats": 7,
+     "countries": [
+      {
+       "k": "US",
+       "n": 310,
+       "visits": 160
+      },
+      {
+       "k": "CN",
+       "n": 40,
+       "visits": 10
+      },
+      {
+       "k": "MY",
+       "n": 40,
+       "visits": 30
+      },
+      {
+       "k": "DE",
+       "n": 20,
+       "visits": 0
+      },
+      {
+       "k": "JP",
+       "n": 10,
+       "visits": 0
+      },
+      {
+       "k": "HK",
+       "n": 10,
+       "visits": 0
+      },
+      {
+       "k": "BR",
+       "n": 10,
+       "visits": 10
+      }
+     ],
+     "browsers": [
+      {
+       "k": "Unknown",
+       "n": 261,
+       "visits": 150
+      },
+      {
+       "k": "Chrome",
+       "n": 160,
+       "visits": 66
+      },
+      {
+       "k": "MobileSafari",
+       "n": 45,
+       "visits": 20
+      },
+      {
+       "k": "GoogleBot",
+       "n": 27,
+       "visits": 7
+      },
+      {
+       "k": "Edge",
+       "n": 26,
+       "visits": 2
+      },
+      {
+       "k": "BingBot",
+       "n": 6,
+       "visits": 5
+      },
+      {
+       "k": "ChromeHeadless",
+       "n": 2,
+       "visits": 1
+      },
+      {
+       "k": "Opera",
+       "n": 1,
+       "visits": 0
+      },
+      {
+       "k": "Firefox",
+       "n": 1,
+       "visits": 0
+      }
+     ],
+     "os": [
+      {
+       "k": "Unknown",
+       "n": 278,
+       "visits": 159
+      },
+      {
+       "k": "Windows",
+       "n": 96,
+       "visits": 35
+      },
+      {
+       "k": "MacOSX",
+       "n": 88,
+       "visits": 32
+      },
+      {
+       "k": "iOS",
+       "n": 45,
+       "visits": 20
+      },
+      {
+       "k": "Android",
+       "n": 16,
+       "visits": 3
+      },
+      {
+       "k": "Linux",
+       "n": 5,
+       "visits": 2
+      },
+      {
+       "k": "ChromeOS",
+       "n": 1,
+       "visits": 0
+      }
+     ],
+     "devices": [
+      {
+       "k": "desktop",
+       "n": 468,
+       "visits": 228
+      },
+      {
+       "k": "mobile",
+       "n": 61,
+       "visits": 23
+      }
+     ],
+     "status": [
+      {
+       "k": "200",
+       "n": 447,
+       "visits": 251
+      },
+      {
+       "k": "301",
+       "n": 33,
+       "visits": 0
+      },
+      {
+       "k": "404",
+       "n": 16,
+       "visits": 0
+      },
+      {
+       "k": "304",
+       "n": 11,
+       "visits": 0
+      },
+      {
+       "k": "405",
+       "n": 8,
+       "visits": 0
+      },
+      {
+       "k": "403",
+       "n": 7,
+       "visits": 0
+      },
+      {
+       "k": "204",
+       "n": 4,
+       "visits": 0
+      },
+      {
+       "k": "206",
+       "n": 3,
+       "visits": 0
+      }
+     ],
+     "cache": [
+      {
+       "k": "dynamic",
+       "n": 463,
+       "visits": 251
+      },
+      {
+       "k": "expired",
+       "n": 18,
+       "visits": 0
+      },
+      {
+       "k": "revalidated",
+       "n": 17,
+       "visits": 0
+      },
+      {
+       "k": "none",
+       "n": 14,
+       "visits": 0
+      },
+      {
+       "k": "miss",
+       "n": 11,
+       "visits": 0
+      },
+      {
+       "k": "hit",
+       "n": 6,
+       "visits": 0
+      }
+     ],
+     "probes": [
+      {
+       "k": "/.env",
+       "n": 3,
+       "visits": 0
+      },
+      {
+       "k": "/.env.bak",
+       "n": 2,
+       "visits": 0
+      },
+      {
+       "k": "/.env.swp",
+       "n": 2,
+       "visits": 0
+      }
+     ],
+     "requests": 529,
+     "visits": 251,
+     "bytes": 24823452,
+     "crawlers": {
+      "GPTBot": {
+       "ok": 1,
+       "fail": 0,
+       "bytes": 2554
+      },
+      "Googlebot": {
+       "ok": 27,
+       "fail": 0,
+       "bytes": 146447
+      },
+      "OAI-SearchBot": {
+       "ok": 5,
+       "fail": 0,
+       "bytes": 2371626
+      },
+      "PerplexityBot": {
+       "ok": 4,
+       "fail": 0,
+       "bytes": 165908
+      },
+      "bingbot": {
+       "ok": 6,
+       "fail": 0,
+       "bytes": 107722
+      },
+      "facebookexternalhit": {
+       "ok": 2,
+       "fail": 0,
+       "bytes": 3073
+      },
+      "meta-webindexer": {
+       "ok": 4,
+       "fail": 0,
+       "bytes": 3447529
+      }
+     },
+     "paths": [
+      {
+       "path": "/",
+       "crawler": "Googlebot",
+       "count": 7
+      },
+      {
+       "path": "/robots.txt",
+       "crawler": "Googlebot",
+       "count": 6
+      },
+      {
+       "path": "/proofpressorg-geometric-completion.html",
+       "crawler": "meta-webindexer",
+       "count": 3
+      },
+      {
+       "path": "/robots.txt",
+       "crawler": "OAI-SearchBot",
+       "count": 3
+      },
+      {
+       "path": "/index.html",
+       "crawler": "bingbot",
+       "count": 2
+      },
+      {
+       "path": "/robots.txt",
+       "crawler": "facebookexternalhit",
+       "count": 2
+      },
+      {
+       "path": "/proofpressorg-element-de",
+       "crawler": "Googlebot",
+       "count": 2
+      },
+      {
+       "path": "/index.html",
+       "crawler": "Googlebot",
+       "count": 1
+      },
+      {
+       "path": "/proofpressorg-advertising.html",
+       "crawler": "meta-webindexer",
+       "count": 1
+      },
+      {
+       "path": "/proofpressorg-set-theory.html",
+       "crawler": "Googlebot",
+       "count": 1
+      },
+      {
+       "path": "/",
+       "crawler": "PerplexityBot",
+       "count": 1
+      },
+      {
+       "path": "/proofpressorg-universal-pump.html",
+       "crawler": "Googlebot",
+       "count": 1
+      },
+      {
+       "path": "/proofpressorg-element-de.html",
+       "crawler": "Googlebot",
+       "count": 1
+      },
+      {
+       "path": "/",
+       "crawler": "bingbot",
+       "count": 1
+      },
+      {
+       "path": "/proofpressorg-periodic-weight.html",
+       "crawler": "Googlebot",
+       "count": 1
+      },
+      {
+       "path": "/robots.txt",
+       "crawler": "PerplexityBot",
+       "count": 1
+      },
+      {
+       "path": "/sitemap.xml",
+       "crawler": "PerplexityBot",
+       "count": 1
+      },
+      {
+       "path": "/proofpressorg-archive.html",
+       "crawler": "Googlebot",
+       "count": 1
+      },
+      {
+       "path": "/robots.txt",
+       "crawler": "bingbot",
+       "count": 1
+      },
+      {
+       "path": "/proofpressorg-propellant-law.html",
+       "crawler": "Googlebot",
+       "count": 1
+      },
+      {
+       "path": "/proofpressorg-goldilocks-annulus.html",
+       "crawler": "bingbot",
+       "count": 1
+      },
+      {
+       "path": "/proofpressorg-velocity-addition-doppler.html",
+       "crawler": "Googlebot",
+       "count": 1
+      },
+      {
+       "path": "/proofpressorg-geometric-completion",
+       "crawler": "OAI-SearchBot",
+       "count": 1
+      },
+      {
+       "path": "/proofpressorg-geometric-completion.html",
+       "crawler": "OAI-SearchBot",
+       "count": 1
+      },
+      {
+       "path": "/proofpressorg-qm-mag-reduction",
+       "crawler": "Googlebot",
+       "count": 1
+      },
+      {
+       "path": "/proofpressorg-propulsion-total-consistency.html",
+       "crawler": "PerplexityBot",
+       "count": 1
+      },
+      {
+       "path": "/proofpressorg-aifios-kernel.html",
+       "crawler": "Googlebot",
+       "count": 1
+      },
+      {
+       "path": "/proofpressorg-goldilocks-annulus.html",
+       "crawler": "Googlebot",
+       "count": 1
+      },
+      {
+       "path": "/proofpressorg-propulsion-total-consistency.html",
+       "crawler": "Googlebot",
+       "count": 1
+      },
+      {
+       "path": "/proofpressorg-fluid-reduction",
+       "crawler": "bingbot",
+       "count": 1
+      },
+      {
+       "path": "/sitemap.xml",
+       "crawler": "GPTBot",
+       "count": 1
+      }
+     ]
     }
    }
   }
  },
- "updated": "2026-12-22T16:43:36Z"
+ "updated": "2026-12-23T16:36:20Z"
 }
